@@ -33,7 +33,7 @@ cd $(deliveryoptimization-cli mcc-get-scripts-path)
 <# 
 ## Étape #2
 Récupérer le certificat dans le dossier
-C:\mccwsl01\Certificates\certs
+C:\MicrosoftConnectedCache\Certificates\certs
 
 ## Étape #2
 Signer le certificat en fonction de la méthode de l'organisation
